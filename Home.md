@@ -1,3 +1,9 @@
+# Autoformat code
+
+Use clang-format:
+E.g. `clang-format -i src/**/*.cpp`
+
+
 # Debugging
 
 Initially create a debug build via `cmake .. -DCMAKE_BUILD_TYPE=Debug`.
