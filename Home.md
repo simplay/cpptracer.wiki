@@ -26,4 +26,4 @@ For example
 
 ```
 valgrind --leak-check=yes ./main.x 100 100 5 1
-``* 
+```
