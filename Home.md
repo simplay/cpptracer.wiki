@@ -3,6 +3,18 @@
 Use clang-format:
 E.g. `clang-format -i src/**/*.cpp`
 
+To preserve a custom formatting, wrap a code section as follows:
+
+```cpp
+// clang-format off
+return (
+  foo,
+  bar,
+  baz
+);
+// clang-format on
+```
+
 
 # Debugging
 
